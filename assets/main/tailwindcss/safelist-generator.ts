@@ -28,7 +28,10 @@ function generateSafelist(): void {
         }
 
         // Merge custom colors with default Tailwind colors
-        const allColors: Record<string, any> = { ...tailwindColors, ...customColors };
+        const allColors: Record<string, any> = {
+            ...tailwindColors,
+            ...customColors,
+        };
 
         const patterns: string[] = [
             'has-{color}-background-color',
