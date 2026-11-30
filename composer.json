@@ -9,7 +9,7 @@
     "license": "MIT",
     "config": {
         "platform": {
-            "php": "8.5"
+            "php": "8.5.13"
         },
         "preferred-install": {
             "*": "dist"
